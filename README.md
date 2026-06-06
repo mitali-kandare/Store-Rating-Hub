@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ### Store Rating Application
 ### Project Overview
 
